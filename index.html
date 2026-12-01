@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sonu Chouhan – AI and Java Consultant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f4f4;--surface:#fff;--ink:#241b1e;--mute:#6f6368;--rose:#b4565f;--rose-soft:#f1dcdd;--line:#e6dcde;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171214;--surface:#211a1d;--ink:#f3eaec;--mute:#ab9ba0;--rose:#e08a93;--rose-soft:#3a2428;--line:#33282c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#171214;--surface:#211a1d;--ink:#f3eaec;--mute:#ab9ba0;--rose:#e08a93;--rose-soft:#3a2428;--line:#33282c;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 "DM Sans",system-ui,sans-serif}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.nav nav{display:flex;gap:22px;font-size:.9rem;overflow-x:auto}
+.nav a{text-decoration:none;color:var(--mute);white-space:nowrap}
+.nav a:hover,.nav a:focus-visible{color:var(--rose)}
+.logo{font-family:"Playfair Display",Georgia,serif;font-weight:700;color:var(--ink)!important}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:24px;min-height:calc(100svh - 56px);padding:24px 0}
+h1{font:700 clamp(3.4rem,9vw,7rem)/.95 "Playfair Display",Georgia,serif;margin:0 0 18px;letter-spacing:-.02em}
+h1 span{display:block;color:var(--rose)}
+.role{font-weight:700;color:var(--mute);margin:0 0 14px;font-size:1.05rem}
+.lead{max-width:52ch;color:var(--mute);margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 22px;border-radius:999px;border:1.5px solid var(--rose);text-decoration:none;font-weight:500}
+.btn.fill{background:var(--rose);color:#fff}
+.btn.fill:hover{filter:brightness(1.08)}
+.btn:not(.fill):hover{background:var(--rose-soft)}
+.stage{position:relative;justify-self:center;width:min(100%,420px);aspect-ratio:300/350;user-select:none;touch-action:manipulation}
+.stage svg{width:100%;height:100%;overflow:visible}
+.bubble{position:absolute;left:0;top:6%;max-width:190px;background:var(--surface);border:1px solid var(--line);border-radius:14px 14px 14px 4px;padding:8px 13px;font-size:.85rem;color:var(--ink);box-shadow:0 6px 18px rgba(0,0,0,.07);transition:opacity .25s}
+#hp{transition:transform .45s cubic-bezier(.3,1.4,.5,1)}
+.near #hp{transform:translate(8px,-34px) rotate(14deg)}
+#arm{opacity:0;transform-origin:215px 238px;transition:opacity .25s}
+.near #arm{opacity:1;animation:wave .7s ease-in-out infinite alternate}
+@keyframes wave{from{transform:rotate(-8deg)}to{transform:rotate(14deg)}}
+#pupils{transition:transform .08s linear}
+#blink{transform-origin:150px 126px;animation:blink 5s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(0)}96%{transform:scaleY(1)}}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font:700 clamp(1.9rem,4vw,2.6rem)/1.1 "Playfair Display",Georgia,serif;margin:0 0 28px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px;padding:0;list-style:none}
+.chips li{background:var(--rose-soft);padding:6px 15px;border-radius:999px;font-size:.92rem}
+.sub{color:var(--mute);margin:20px 0 10px;font-weight:700}
+.job{display:grid;grid-template-columns:190px 1fr;gap:24px}
+.job time{color:var(--mute);font-size:.95rem}
+.job h3,.proj h3,.edu h3{margin:0 0 4px;font:700 1.25rem/1.3 "Playfair Display",Georgia,serif}
+.job ul{margin:10px 0 0;padding-left:20px;max-width:68ch}
+.job li{margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px}
+.proj time{color:var(--rose);font-size:.9rem;font-weight:500}
+.proj p{margin:10px 0 0;color:var(--mute)}
+.proj p b{color:var(--ink);font-weight:700}
+.edu p,.cert p{margin:2px 0 0;color:var(--mute)}
+.cert{padding:14px 0;border-bottom:1px solid var(--line)}
+.cert:last-child{border:0}
+.cert h3{margin:0;font-size:1.05rem}
+.contact a.big{display:block;font:700 clamp(1.4rem,4vw,2.3rem)/1.3 "Playfair Display",Georgia,serif;text-decoration:none;color:var(--rose);word-break:break-word}
+.contact .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+footer{padding:28px 0 40px;color:var(--mute);font-size:.9rem;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media(max-width:820px){.hero{grid-template-columns:1fr;min-height:0;padding-top:36px}.stage{order:-1;width:min(66%,260px);margin-top:18px}.job{grid-template-columns:1fr;gap:6px}}
+
+[hidden]{display:none!important}button.btn{background:transparent;color:var(--ink);font:inherit;cursor:pointer}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+<a class="logo" href="#top">Sonu Chouhan</a>
+<nav aria-label="Sections"><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a><button id="theme" aria-label="Toggle dark mode" style="background:none;border:0;color:var(--mute)">◐</button></nav>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+<div>
+<h1>Sonu <span>Chouhan</span></h1>
+<p class="role">AI and Java Consultant based in Indore</p>
+<p class="lead">I build AI chatbots, prompt workflows, automations and Java-based solutions that take repetitive work off real-estate teams: customer replies, property inventory and sales-call analysis.</p>
+<div class="btns"><a class="btn fill" href="#projects">See my work</a><a class="btn" href="#contact">Get in touch</a><a class="btn" href="Sonu_Chouhan_resume.pdf" download>Download resume</a></div>
+</div>
+<div class="stage" id="stage" role="img" aria-label="Illustrated character working on a laptop who looks at your cursor and waves when you get close">
+<div class="bubble" id="bubble">Psst, move your cursor over here.</div>
+<svg viewBox="0 0 300 350" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="150" cy="120" rx="60" ry="64" fill="#2b1a17"/>
+<circle cx="150" cy="52" r="26" fill="#2b1a17"/>
+<path d="M62 350C62 258 98 218 150 218s88 40 88 132z" fill="#fff" stroke="#e3d8da" stroke-width="2"/>
+<path d="M126 218l24 30 24-30" fill="none" stroke="#e3d8da" stroke-width="2"/>
+<rect x="137" y="170" width="26" height="52" rx="10" fill="#e9b894"/>
+<ellipse cx="150" cy="124" rx="46" ry="52" fill="#f3c6a5"/>
+<path d="M104 112c4-34 30-48 48-46 24 0 44 18 44 46-14-24-34-34-52-34s-30 14-40 34z" fill="#2b1a17"/>
+<g id="eyes"><ellipse cx="131" cy="127" rx="9" ry="10" fill="#fff"/><ellipse cx="169" cy="127" rx="9" ry="10" fill="#fff"/>
+<g id="pupils"><circle cx="131" cy="127" r="5" fill="#3a2418"/><circle cx="169" cy="127" r="5" fill="#3a2418"/></g>
+<rect id="blink" x="120" y="115" width="62" height="24" rx="10" fill="#f3c6a5" style="transform:scaleY(0)"/></g>
+<path d="M120 112q11-7 21 0M159 112q11-7 21 0" fill="none" stroke="#2b1a17" stroke-width="3" stroke-linecap="round"/>
+<path d="M138 150q12 11 24 0" fill="none" stroke="#b4565f" stroke-width="3" stroke-linecap="round"/>
+<circle cx="116" cy="146" r="7" fill="#f09c9c" opacity=".45"/><circle cx="184" cy="146" r="7" fill="#f09c9c" opacity=".45"/>
+<g id="hp"><path d="M102 118C102 58 198 58 198 118" fill="none" stroke="#f1f1f2" stroke-width="9" stroke-linecap="round"/>
+<rect x="92" y="108" width="19" height="38" rx="9" fill="#f1f1f2" stroke="#d6d6da"/><rect x="189" y="108" width="19" height="38" rx="9" fill="#f1f1f2" stroke="#d6d6da"/></g>
+<g id="arm"><line x1="215" y1="238" x2="256" y2="160" stroke="#fff" stroke-width="26" stroke-linecap="round"/><line x1="215" y1="238" x2="256" y2="160" stroke="#e3d8da" stroke-width="1.5" stroke-linecap="round" opacity=".6"/><circle cx="258" cy="148" r="14" fill="#f3c6a5"/></g>
+<rect x="76" y="262" width="148" height="86" rx="8" fill="#c8cbd1"/>
+<circle cx="150" cy="305" r="8" fill="#e7e9ec"/>
+<rect x="58" y="344" width="184" height="8" rx="4" fill="#aeb2b9"/>
+<ellipse cx="96" cy="268" rx="13" ry="9" fill="#f3c6a5"/><ellipse cx="204" cy="268" rx="13" ry="9" fill="#f3c6a5"/>
+</svg>
+</div>
+</div>
+
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<p class="sub" style="margin-top:0">Technical</p>
+<ul class="chips"><li>AI/ML</li><li>AI Agents</li><li>AI Chatbots</li><li>Prompt Engineering</li><li>n8n</li><li>Make.com</li><li>Java</li><li>Python</li><li>OOPs</li><li>HTML</li><li>CSS3</li><li>JavaScript</li><li>SQL</li><li>MySQL</li><li>NoSQL</li><li>JSON</li></ul>
+<p class="sub">Other</p>
+<ul class="chips"><li>Effective communication</li><li>Problem solving</li><li>Adaptability</li><li>Attention to detail</li><li>Team collaboration</li></ul>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<h2>Experience</h2>
+<div class="job"><time>May 2025 to present</time>
+<div><h3>AI Consultant, Dhanshri Infrabulls Pvt. Ltd.</h3><div style="color:var(--mute)">Indore, Madhya Pradesh</div>
+<ul><li>Work on AI-assisted solutions and prompt design for real-estate operations and customer queries.</li>
+<li>Contribute to chatbot and WhatsApp Business API workflows for customer communication and campaigns.</li>
+<li>Develop and improve an internal property management app covering project inventory, plot details, bookings and customer records.</li>
+<li>Build sales-call transcription and analysis workflows with speech-to-text tools, Make.com and Google Sheets.</li>
+<li>Integrate AI services and business tools to reduce repetitive manual work.</li></ul></div></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<div class="grid">
+<article class="proj"><time>Mar 2026 to Jul 2026</time><h3>Dhanshri Properties Management App</h3>
+<p>An AI-powered system for managing real-estate projects, plot inventory, bookings, CRM and sales, built with AI, automation, Google Sheets, APIs and Firebase.</p>
+<p><b>My role:</b> AI features, automation workflows, property inventory, API integrations and interactive project and plot management.</p></article>
+<article class="proj"><time>Dec 2025 to Mar 2026</time><h3>AI Automation for Sales Call Analysis</h3>
+<p>A workflow that transcribes sales executive calls and evaluates call quality using AI, Make.com and Google Sheets.</p>
+<p><b>My role:</b> Automation workflows, AI transcription, data processing and automated call-performance analysis.</p></article>
+<article class="proj"><time>Feb 2024 to May 2024</time><h3>Sign Language Recognition with a Multi-Headed CNN</h3>
+<p>A Python system that converts hand gestures into text and speech.</p>
+<p><b>My role:</b> Research, documentation, data organization, front-end work and team communication.</p></article>
+<article class="proj"><time>Sep 2023 to Nov 2023</time><h3>Property Price Prediction</h3>
+<p>A Python machine-learning model that predicts property prices from multiple features, with a reported accuracy of 93.77%.</p>
+<p><b>My role:</b> Built the website interface in HTML, CSS and JavaScript, plus research and team coordination.</p></article>
+</div></div></section>
+
+<section id="education"><div class="wrap">
+<h2>Education and training</h2>
+<div class="edu"><h3>Prestige Institute of Engineering Management and Research</h3>
+<p>B.Tech, Computer Science and Engineering, Aug 2021 to Jun 2025. CGPA 7.36/10</p></div>
+<p class="sub">Certifications</p>
+<div class="cert"><h3>Advanced Artificial Intelligence Training, Redington with Microsoft</h3><p>Jan 2025. Certificate course in Artificial Intelligence.</p></div>
+<div class="cert"><h3>Prompt Engineering Training, HiTech, Ahmedabad</h3><p>Nov 2024. Effective prompt design and optimization.</p></div>
+<div class="cert"><h3>Ignite Program by NEN (National Entrepreneurship Network)</h3><p>Apr 2022 to May 2022. Startup fundamentals, research, innovation, pitching and presentation skills.</p></div>
+<p class="sub">Co-curricular</p>
+<p style="margin:0;color:var(--mute)">Volunteered in workshops and competitions, helping with task management and participant queries.</p>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2>Let’s work together</h2>
+<a class="big" href="mailto:sonuchouhan1528@gmail.com">sonuchouhan1528@gmail.com</a>
+<div class="row"><a class="btn fill" href="tel:+917000577087">Call 7000577087</a><!-- TODO: yahan apni LinkedIn profile ka link daalo, jaise https://www.linkedin.com/in/yourname -->
+<a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="Sonu_Chouhan_resume.pdf" download>Download resume</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Sonu Chouhan</span><span>Indore, Madhya Pradesh</span></div></footer>
+
+<script>
+(function(){
+var stage=document.getElementById('stage'),pupils=document.getElementById('pupils'),bubble=document.getElementById('bubble');
+function look(x,y){
+  var r=stage.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height*.36;
+  var dx=x-cx,dy=y-cy,d=Math.hypot(dx,dy)||1,m=Math.min(1,d/200)*5;
+  pupils.style.transform='translate('+(dx/d*m).toFixed(1)+'px,'+(dy/d*m*.8).toFixed(1)+'px)';
+  var near=d<Math.max(230,r.width*.7);
+  stage.classList.toggle('near',near);
+  bubble.textContent=near?'Hi, I\u2019m Sonu. Scroll down for my work!':'Oh, you\u2019re here. What caught your eye?';
+}
+pupils.style.transform='translate(0,4px)';
+addEventListener('pointermove',function(e){look(e.clientX,e.clientY)});
+stage.addEventListener('click',function(){stage.classList.toggle('near');bubble.textContent=stage.classList.contains('near')?'Hi, I\u2019m Sonu. Scroll down for my work!':'Back to work\u2026'});
+document.addEventListener('mouseleave',function(){stage.classList.remove('near');pupils.style.transform='translate(0,4px)';bubble.textContent='Psst, move your cursor over here.'});
+var root=document.documentElement,btn=document.getElementById('theme');
+btn.addEventListener('click',function(){
+  var dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+  root.dataset.theme=dark?'light':'dark';
+});
+})();
+</script>
+</body>
+</html>
